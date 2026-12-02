@@ -26,11 +26,19 @@ Faces found: 3
 
 Landscape photo (`images/landscape.jpg`):
 
+```
+> python process.py images\landscape.jpg -o output\landscape
+Image size: 1000x1500
+Faces found: 0
+```
+
 | Grayscale | Edges |
 |---|---|
 | ![Grayscale](output/landscape/gray.png) | ![Edges](output/landscape/edges.png) |
 
 Sample photos are from Pexels, which allows free use.
+
+I tuned `FACE_MIN_NEIGHBORS` to 8. With the default value of 5 the model marked 2 false faces on the landscape photo. A higher value removes false detections, but too high a value can miss real faces.
 
 ## Requirements
 
